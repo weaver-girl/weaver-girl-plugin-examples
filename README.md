@@ -1,17 +1,17 @@
-# Weaver-Girl Plugin Gallery
+# Weaver-Girl Plugin Examples
 
-The public reference collection of plugins published through the
+Example plugins published through the
 [Weaver-Girl plugin registry](https://github.com/weaver-girl/weaver-girl-registry) — what a
-GitHub-backed artifact store looks like when that registry runs with
+GitHub-backed artifact store looks like when the registry runs with
 `REGISTRY_ARTIFACT_STORAGE=github`.
 
-Look at any release here and you see the convention: one release per plugin (`wgr-<plugin>`), one
+Every release here follows the same simple convention: one release per plugin (`wgr-<plugin>`), one
 jar asset per published version, and a `.sha256` beside it. The registry holds identity, checksums,
 verification reports and audit in its database; the bytes live here, served by GitHub.
 
 Every jar here passed the registry's verification gate before it was stored — contract version,
 embedded platform classes, ServiceLoader entries, semver. They are small on purpose: real, verifiable
-plugin jars whose classes are minimal stubs, so the gallery stays light while still exercising the
+plugin jars whose classes are minimal stubs, so these examples stay small while still exercising the
 whole publish → verify → download path.
 
 ## Example plugins
@@ -20,19 +20,19 @@ Each one is a separate release: `wgr-<plugin>` holds the jar and its `.sha256`.
 
 | Plugin | Version | SHA-256 (first 16) |
 | --- | --- | --- |
-| [`http-chain`](https://github.com/weaver-girl/weaver-girl-plugin-gallery/releases/tag/wgr-http-chain) | `3.0.0-rc.1` | `e1f474ea9ff6ad36…` |
-| [`order-trace`](https://github.com/weaver-girl/weaver-girl-plugin-gallery/releases/tag/wgr-order-trace) | `2.3.0` | `9140ccf99946372a…` |
-| [`payment-audit`](https://github.com/weaver-girl/weaver-girl-plugin-gallery/releases/tag/wgr-payment-audit) | `1.0.0` | `d922844cfda906bc…` |
-| [`slow-query-alert`](https://github.com/weaver-girl/weaver-girl-plugin-gallery/releases/tag/wgr-slow-query-alert) | `1.2.1` | `99b28d2f47396c55…` |
-| [`tenant-guard`](https://github.com/weaver-girl/weaver-girl-plugin-gallery/releases/tag/wgr-tenant-guard) | `0.4.1-beta.2` | `aca1e69993bb442b…` |
+| [`http-chain`](https://github.com/weaver-girl/weaver-girl-plugin-examples/releases/tag/wgr-http-chain) | `3.0.0-rc.1` | `e1f474ea9ff6ad36…` |
+| [`order-trace`](https://github.com/weaver-girl/weaver-girl-plugin-examples/releases/tag/wgr-order-trace) | `2.3.0` | `9140ccf99946372a…` |
+| [`payment-audit`](https://github.com/weaver-girl/weaver-girl-plugin-examples/releases/tag/wgr-payment-audit) | `1.0.0` | `d922844cfda906bc…` |
+| [`slow-query-alert`](https://github.com/weaver-girl/weaver-girl-plugin-examples/releases/tag/wgr-slow-query-alert) | `1.2.1` | `99b28d2f47396c55…` |
+| [`tenant-guard`](https://github.com/weaver-girl/weaver-girl-plugin-examples/releases/tag/wgr-tenant-guard) | `0.4.1-beta.2` | `aca1e69993bb442b…` |
 
 ## Download and check
 
 Each asset is usable without logging in:
 
 ```bash
-curl -L -O https://github.com/weaver-girl/weaver-girl-plugin-gallery/releases/download/wgr-order-trace/order-trace-2.3.0.jar
-curl -L -O https://github.com/weaver-girl/weaver-girl-plugin-gallery/releases/download/wgr-order-trace/order-trace-2.3.0.jar.sha256
+curl -L -O https://github.com/weaver-girl/weaver-girl-plugin-examples/releases/download/wgr-order-trace/order-trace-2.3.0.jar
+curl -L -O https://github.com/weaver-girl/weaver-girl-plugin-examples/releases/download/wgr-order-trace/order-trace-2.3.0.jar.sha256
 sha256sum -c order-trace-2.3.0.jar.sha256
 ```
 
@@ -56,7 +56,7 @@ POST $REGISTRY/api/versions
   -F publish=true -F allowWarnings=true
 ```
 
-With `REGISTRY_GITHUB_RELEASE_REPO=weaver-girl/weaver-girl-plugin-gallery` and
+With `REGISTRY_GITHUB_RELEASE_REPO=weaver-girl/weaver-girl-plugin-examples` and
 `REGISTRY_ARTIFACT_STORAGE=github`, the registry uploaded the verified jar as an asset on the
 `wgr-order-trace` release and recorded its checksum. Turning the repository public makes the
 registry also hand out direct asset URLs for `?redirect=true`; while it is private the registry
