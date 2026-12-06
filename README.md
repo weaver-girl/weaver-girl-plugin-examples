@@ -16,15 +16,10 @@ test repository stays small and still exercises the whole publish/download path.
 
 ## Example plugins
 
-Each one is a separate release: \`wgr-<plugin>\` holds the jar and its \`.sha256\`.
+Each one is a separate release: `wgr-<plugin>` holds the jar and its `.sha256`.
 
 | Plugin | Version | SHA-256 (first 16) |
 | --- | --- | --- |
-| [`http-chain`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-http-chain) | `3.0.0-rc.1` | `e1f474ea9ff6ad36…` |
-| [`order-trace`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-order-trace) | `2.3.0` | `9140ccf99946372a…` |
-| [`payment-audit`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-payment-audit) | `1.0.0` | `d922844cfda906bc…` |
-| [`slow-query-alert`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-slow-query-alert) | `1.2.1` | `99b28d2f47396c55…` |
-| [`tenant-guard`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-tenant-guard) | `0.4.1-beta.2` | `aca1e69993bb442b…` |
 | [`http-chain`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-http-chain) | `3.0.0-rc.1` | `e1f474ea9ff6ad36…` |
 | [`order-trace`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-order-trace) | `2.3.0` | `9140ccf99946372a…` |
 | [`payment-audit`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-payment-audit) | `1.0.0` | `d922844cfda906bc…` |
