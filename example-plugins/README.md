@@ -1,13 +1,13 @@
-# Example plugins: source of the published jars
+# The plugins behind the gallery
 
 The jar assets under `releases/tag/wgr-<plugin>` are built from the directories here. Each has the
 contract files a Weaver-Girl plugin needs — `META-INF/weaver-girl-plugin.properties`,
 `META-INF/weavergirl-capabilities`, and a `META-INF/services/` entry — plus a README that states
 what the plugin does, which registry versions depend on it, and how to publish it again.
 
-These are deliberately minimal: the point is that every release in this repository was verified by
-the registry before it was stored, not that these are production plugins. Copy a directory, rename
-the plugin, and you have the shape of a real plugin to work from.
+These are deliberately minimal — the point is that every jar in this gallery passed the registry's
+verification gate, not that these are production plugins. Copy a directory, rename the plugin, and
+you have the shape of a real plugin to build on.
 
 | Plugin | Version | Source |
 | --- | --- | --- |
