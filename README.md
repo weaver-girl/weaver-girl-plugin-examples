@@ -16,18 +16,21 @@ test repository stays small and still exercises the whole publish/download path.
 
 ## Example plugins
 
-| Plugin | Version | SHA-256 |
+Each one is a separate release: \`wgr-<plugin>\` holds the jar and its \`.sha256\`.
+
+| Plugin | Version | SHA-256 (first 16) |
 | --- | --- | --- |
-| [`http-chain`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-http-chain) | `http-chain` | `3.0.0-rc.1` | `e1f474ea9ff6ad369466497f266ab2d07255d89e4cd734c5604763fe318e52fa…` |
-| [`order-trace`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-order-trace) | `order-trace` | `2.3.0` | `9140ccf99946372a2296b955a487ce96165a2320905c19565201c22a5874ea23…` |
-| [`payment-audit`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-payment-audit) | `payment-audit` | `1.0.0` | `d922844cfda906bc54479a96e4aa2283d263b40bfd4f18669177c6242b4eabc3…` |
-| [`slow-query-alert`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-slow-query-alert) | `slow-query-alert` | `1.2.1` | `99b28d2f47396c55100d7188a01016ab33b8b00b0415e6c26e0b5a81d8e44488…` |
-| [`tenant-guard`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-tenant-guard) | `tenant-guard` | `0.4.1-beta.2` | `aca1e69993bb442bdf9f561e14d9e7be653ec9a786bdfdb1fc1cfb714244e91f…` |
-| [`http-chain`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-http-chain) | `http-chain` | `3.0.0-rc.1` | `e1f474ea9ff6ad369466497f266ab2d07255d89e4cd734c5604763fe318e52fa…` |
-| [`order-trace`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-order-trace) | `order-trace` | `2.3.0` | `9140ccf99946372a2296b955a487ce96165a2320905c19565201c22a5874ea23…` |
-| [`payment-audit`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-payment-audit) | `payment-audit` | `1.0.0` | `d922844cfda906bc54479a96e4aa2283d263b40bfd4f18669177c6242b4eabc3…` |
-| [`slow-query-alert`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-slow-query-alert) | `slow-query-alert` | `1.2.1` | `99b28d2f47396c55100d7188a01016ab33b8b00b0415e6c26e0b5a81d8e44488…` |
-| [`tenant-guard`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-tenant-guard) | `tenant-guard` | `0.4.1-beta.2` | `aca1e69993bb442bdf9f561e14d9e7be653ec9a786bdfdb1fc1cfb714244e91f…` |
+| [`http-chain`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-http-chain) | `3.0.0-rc.1` | `e1f474ea9ff6ad36…` |
+| [`order-trace`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-order-trace) | `2.3.0` | `9140ccf99946372a…` |
+| [`payment-audit`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-payment-audit) | `1.0.0` | `d922844cfda906bc…` |
+| [`slow-query-alert`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-slow-query-alert) | `1.2.1` | `99b28d2f47396c55…` |
+| [`tenant-guard`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-tenant-guard) | `0.4.1-beta.2` | `aca1e69993bb442b…` |
+| [`http-chain`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-http-chain) | `3.0.0-rc.1` | `e1f474ea9ff6ad36…` |
+| [`order-trace`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-order-trace) | `2.3.0` | `9140ccf99946372a…` |
+| [`payment-audit`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-payment-audit) | `1.0.0` | `d922844cfda906bc…` |
+| [`slow-query-alert`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-slow-query-alert) | `1.2.1` | `99b28d2f47396c55…` |
+| [`tenant-guard`](https://github.com/weaver-girl/weaver-girl-registry-test/releases/tag/wgr-tenant-guard) | `0.4.1-beta.2` | `aca1e69993bb442b…` |
+
 ## Download and check
 
 Each asset is usable without logging in:
